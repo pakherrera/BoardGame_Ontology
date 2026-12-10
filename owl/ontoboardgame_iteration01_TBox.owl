@@ -1,0 +1,623 @@
+<?xml version="1.0"?>
+<rdf:RDF xmlns="http://www.semanticweb.org/pakoherrera/ontoboardgame#"
+     xml:base="http://www.semanticweb.org/pakoherrera/ontoboardgame"
+     xmlns:bgo="http://www.semanticweb.org/pakoherrera/ontoboardgame#"
+     xmlns:owl="http://www.w3.org/2002/07/owl#"
+     xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+     xmlns:xml="http://www.w3.org/XML/1998/namespace"
+     xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
+     xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+     xmlns:schema="https://schema.org/">
+    <owl:Ontology rdf:about="http://www.semanticweb.org/pakoherrera/ontoboardgame">
+        <owl:versionIRI rdf:resource="http://www.semanticweb.org/pakoherrera/ontoboardgame/1.0.0"/>
+    </owl:Ontology>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Object Properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.semanticweb.org/pakoherrera/ontoboardgame#designedBy -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/pakoherrera/ontoboardgame#designedBy">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/pakoherrera/ontoboardgame#BoardGame"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/pakoherrera/ontoboardgame#Designer"/>
+        <rdfs:comment xml:lang="en">link a board game with the people who designed it</rdfs:comment>
+        <rdfs:comment xml:lang="es">relaciona un juego de mesa con las personas que lo diseñaron</rdfs:comment>
+        <rdfs:label xml:lang="en">designed by</rdfs:label>
+        <rdfs:label xml:lang="es">diseñado por</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/pakoherrera/ontoboardgame#hasCategory -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/pakoherrera/ontoboardgame#hasCategory">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/pakoherrera/ontoboardgame#BoardGame"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/pakoherrera/ontoboardgame#Category"/>
+        <rdfs:comment xml:lang="en">link a board game with the categories to which it belongs</rdfs:comment>
+        <rdfs:comment xml:lang="es">relaciona un juego de mesa con las categorías a las que pertenece</rdfs:comment>
+        <rdfs:label xml:lang="en">has category</rdfs:label>
+        <rdfs:label xml:lang="es">tiene categoría</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/pakoherrera/ontoboardgame#hasLanguageDependence -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/pakoherrera/ontoboardgame#hasLanguageDependence">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/pakoherrera/ontoboardgame#BoardGame"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/pakoherrera/ontoboardgame#LanguageDependence"/>
+        <rdfs:comment xml:lang="en">link a board game with the language dependence in its components</rdfs:comment>
+        <rdfs:comment xml:lang="es">relaciona un juego de mesa con la dependencia lingüística de sus componentes</rdfs:comment>
+        <rdfs:label xml:lang="en">has language dependence</rdfs:label>
+        <rdfs:label xml:lang="es">tiene dependencia lingüística</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/pakoherrera/ontoboardgame#hasMechanic -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/pakoherrera/ontoboardgame#hasMechanic">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/pakoherrera/ontoboardgame#BoardGame"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/pakoherrera/ontoboardgame#Mechanic"/>
+        <rdfs:comment xml:lang="en">link a game with the mechanics it uses</rdfs:comment>
+        <rdfs:comment xml:lang="es">relaciona un juego con las mecánicas que utiliza</rdfs:comment>
+        <rdfs:label xml:lang="en">has mechanic</rdfs:label>
+        <rdfs:label xml:lang="es">tiene mecánica</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/pakoherrera/ontoboardgame#publishedBy -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/pakoherrera/ontoboardgame#publishedBy">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/pakoherrera/ontoboardgame#BoardGame"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/pakoherrera/ontoboardgame#Publisher"/>
+        <rdfs:comment xml:lang="en">link a board game with the organizations which publish it</rdfs:comment>
+        <rdfs:comment xml:lang="es">relaciona un juego de mesa con las empresas que lo publicaron</rdfs:comment>
+        <rdfs:label xml:lang="es">publicado por</rdfs:label>
+        <rdfs:label xml:lang="en">published by</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Data properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.semanticweb.org/pakoherrera/ontoboardgame#averageRating -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/pakoherrera/ontoboardgame#averageRating">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/pakoherrera/ontoboardgame#BoardGame"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+        <rdfs:comment xml:lang="en">Average rating according to BoardGameGeek community</rdfs:comment>
+        <rdfs:comment xml:lang="es">Valoración media según la comunidad de usuarios de BoardGameGeek</rdfs:comment>
+        <rdfs:label xml:lang="en">Average Rating</rdfs:label>
+        <rdfs:label xml:lang="es">Valoración media</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/pakoherrera/ontoboardgame#bggCategoryId -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/pakoherrera/ontoboardgame#bggCategoryId">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/pakoherrera/ontoboardgame#Category"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+        <rdfs:label xml:lang="en">BGG Category Identifier</rdfs:label>
+        <rdfs:label xml:lang="es">Identificador BGG de la categoría</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/pakoherrera/ontoboardgame#bggDesignerId -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/pakoherrera/ontoboardgame#bggDesignerId">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/pakoherrera/ontoboardgame#Designer"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+        <rdfs:label xml:lang="en">BGG Designer Identifier</rdfs:label>
+        <rdfs:label xml:lang="es">Identificador BGG del diseñador</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/pakoherrera/ontoboardgame#bggGameId -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/pakoherrera/ontoboardgame#bggGameId">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/pakoherrera/ontoboardgame#BoardGame"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+        <rdfs:label xml:lang="en">BGG Game Identifier</rdfs:label>
+        <rdfs:label xml:lang="es">Identificador BGG del juego</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/pakoherrera/ontoboardgame#bggMechanicId -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/pakoherrera/ontoboardgame#bggMechanicId">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/pakoherrera/ontoboardgame#Mechanic"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+        <rdfs:label xml:lang="en">BGG Mechanic Identifier</rdfs:label>
+        <rdfs:label xml:lang="es">Identificador BGG de la mecánica</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/pakoherrera/ontoboardgame#bggPublisherId -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/pakoherrera/ontoboardgame#bggPublisherId">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/pakoherrera/ontoboardgame#Publisher"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+        <rdfs:label xml:lang="en">BGG Publisher Identifier</rdfs:label>
+        <rdfs:label xml:lang="es">Identificador BGG de la editorial</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/pakoherrera/ontoboardgame#maxPlayTime -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/pakoherrera/ontoboardgame#maxPlayTime">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/pakoherrera/ontoboardgame#BoardGame"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+        <rdfs:label xml:lang="es">Duración máxima de partida (en minutos)</rdfs:label>
+        <rdfs:label xml:lang="en">Maximum Play Time (in minutes)</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/pakoherrera/ontoboardgame#maxPlayers -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/pakoherrera/ontoboardgame#maxPlayers">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/pakoherrera/ontoboardgame#BoardGame"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+        <rdfs:label xml:lang="en">Maximum Number of Players</rdfs:label>
+        <rdfs:label xml:lang="es">Número máximo de jugadores</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/pakoherrera/ontoboardgame#minPlayTime -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/pakoherrera/ontoboardgame#minPlayTime">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/pakoherrera/ontoboardgame#BoardGame"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+        <rdfs:label xml:lang="es">Duración mínima de partida (en minutos)</rdfs:label>
+        <rdfs:label xml:lang="en">Minimun Play Time (in minutes)</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/pakoherrera/ontoboardgame#minPlayers -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/pakoherrera/ontoboardgame#minPlayers">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/pakoherrera/ontoboardgame#BoardGame"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+        <rdfs:label xml:lang="en">Minimun Number of Players</rdfs:label>
+        <rdfs:label xml:lang="es">Número mínimo de jugadores</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/pakoherrera/ontoboardgame#minimumAge -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/pakoherrera/ontoboardgame#minimumAge">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/pakoherrera/ontoboardgame#BoardGame"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+        <rdfs:label xml:lang="es">Edad mínima</rdfs:label>
+        <rdfs:label xml:lang="en">Minimum Age</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/pakoherrera/ontoboardgame#publicationYear -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/pakoherrera/ontoboardgame#publicationYear">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/pakoherrera/ontoboardgame#BoardGame"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+        <rdfs:label xml:lang="es">Año de publicación</rdfs:label>
+        <rdfs:label xml:lang="en">Publication Year</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/pakoherrera/ontoboardgame#title -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/pakoherrera/ontoboardgame#title">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/pakoherrera/ontoboardgame#BoardGame"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+        <rdfs:label xml:lang="en">Title</rdfs:label>
+        <rdfs:label xml:lang="es">Título</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/pakoherrera/ontoboardgame#weight -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/pakoherrera/ontoboardgame#weight">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/pakoherrera/ontoboardgame#BoardGame"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+        <rdfs:comment xml:lang="en">Average game weight according to BoardGameGeek community</rdfs:comment>
+        <rdfs:comment xml:lang="es">Dificultad media según la comunidad de usuarios de BoardGameGeek</rdfs:comment>
+        <rdfs:label xml:lang="es">Peso</rdfs:label>
+        <rdfs:label xml:lang="en">Weight</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Classes
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://schema.org/Organization -->
+
+    <owl:Class rdf:about="http://schema.org/Organization"/>
+    
+
+
+    <!-- http://schema.org/Person -->
+
+    <owl:Class rdf:about="http://schema.org/Person"/>
+    
+
+
+    <!-- http://www.semanticweb.org/pakoherrera/ontoboardgame#BoardGame -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/pakoherrera/ontoboardgame#BoardGame">
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/pakoherrera/ontoboardgame#hasLanguageDependence"/>
+                <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+                <owl:onClass rdf:resource="http://www.semanticweb.org/pakoherrera/ontoboardgame#LanguageDependence"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:comment xml:lang="es">Entidad central de la ontología que es descrita por sus características, relaciones y datos</rdfs:comment>
+        <rdfs:comment xml:lang="en">Ontology central entity described by its characteristics, relationships and data</rdfs:comment>
+        <rdfs:label xml:lang="en">Board Game</rdfs:label>
+        <rdfs:label xml:lang="es">Juego de mesa</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/pakoherrera/ontoboardgame#Category -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/pakoherrera/ontoboardgame#Category">
+        <rdfs:comment xml:lang="es">Clasificación temática de un juego. Un juego puede pertenecer a varias categorías</rdfs:comment>
+        <rdfs:comment xml:lang="en">Thematic classification of a game. A game can belong to several categories</rdfs:comment>
+        <rdfs:label xml:lang="en">Category</rdfs:label>
+        <rdfs:label xml:lang="es">Categoría</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/pakoherrera/ontoboardgame#Designer -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/pakoherrera/ontoboardgame#Designer">
+        <rdfs:subClassOf rdf:resource="http://schema.org/Person"/>
+        <rdfs:comment xml:lang="en">Person attibuted the design of a game. A game may have several designers</rdfs:comment>
+        <rdfs:comment xml:lang="es">Persona a la cual se le atribuye el diseño de un juego. Un juego puede tener varios diseñadores</rdfs:comment>
+        <rdfs:label xml:lang="en">Designer</rdfs:label>
+        <rdfs:label xml:lang="es">Diseñador</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/pakoherrera/ontoboardgame#FillerGame -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/pakoherrera/ontoboardgame#FillerGame">
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://www.semanticweb.org/pakoherrera/ontoboardgame#LowWeightGame"/>
+                    <rdf:Description rdf:about="http://www.semanticweb.org/pakoherrera/ontoboardgame#ShortDurationGame"/>
+                </owl:intersectionOf>
+            </owl:Class>
+        </owl:equivalentClass>
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/pakoherrera/ontoboardgame#BoardGame"/>
+        <rdfs:comment xml:lang="en">Board game with short duration and low weight</rdfs:comment>
+        <rdfs:comment xml:lang="es">Juego de mesa de corta duración y peso bajo</rdfs:comment>
+        <rdfs:label xml:lang="en">Filler Game</rdfs:label>
+        <rdfs:label xml:lang="es">Juego de relleno</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/pakoherrera/ontoboardgame#InitiationGame -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/pakoherrera/ontoboardgame#InitiationGame">
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://www.semanticweb.org/pakoherrera/ontoboardgame#BoardGame"/>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://www.semanticweb.org/pakoherrera/ontoboardgame#maxPlayTime"/>
+                        <owl:someValuesFrom>
+                            <rdfs:Datatype>
+                                <owl:onDatatype rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+                                <owl:withRestrictions rdf:parseType="Collection">
+                                    <rdf:Description>
+                                        <xsd:maxInclusive rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">50</xsd:maxInclusive>
+                                    </rdf:Description>
+                                </owl:withRestrictions>
+                            </rdfs:Datatype>
+                        </owl:someValuesFrom>
+                    </owl:Restriction>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://www.semanticweb.org/pakoherrera/ontoboardgame#minimumAge"/>
+                        <owl:someValuesFrom>
+                            <rdfs:Datatype>
+                                <owl:onDatatype rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+                                <owl:withRestrictions rdf:parseType="Collection">
+                                    <rdf:Description>
+                                        <xsd:maxInclusive rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">14</xsd:maxInclusive>
+                                    </rdf:Description>
+                                </owl:withRestrictions>
+                            </rdfs:Datatype>
+                        </owl:someValuesFrom>
+                    </owl:Restriction>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://www.semanticweb.org/pakoherrera/ontoboardgame#weight"/>
+                        <owl:someValuesFrom>
+                            <rdfs:Datatype>
+                                <owl:onDatatype rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+                                <owl:withRestrictions rdf:parseType="Collection">
+                                    <rdf:Description>
+                                        <xsd:maxInclusive rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">2.5</xsd:maxInclusive>
+                                    </rdf:Description>
+                                </owl:withRestrictions>
+                            </rdfs:Datatype>
+                        </owl:someValuesFrom>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </owl:equivalentClass>
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/pakoherrera/ontoboardgame#BoardGame"/>
+        <rdfs:comment xml:lang="en">Board game for initiation players defined by its maximum playing time, BGG&apos;s weight and minimum recommended age</rdfs:comment>
+        <rdfs:comment xml:lang="es">Juego de iniciación definido por su duración máxima, peso BGG y edad mínima recomendada</rdfs:comment>
+        <rdfs:label xml:lang="en">Initiation Game</rdfs:label>
+        <rdfs:label xml:lang="es">Juego de iniciación</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/pakoherrera/ontoboardgame#LanguageDependence -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/pakoherrera/ontoboardgame#LanguageDependence">
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:oneOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://www.semanticweb.org/pakoherrera/ontoboardgame#ExtensiveUseOfText"/>
+                    <rdf:Description rdf:about="http://www.semanticweb.org/pakoherrera/ontoboardgame#ModerateInGameText"/>
+                    <rdf:Description rdf:about="http://www.semanticweb.org/pakoherrera/ontoboardgame#NoNecessaryInGameText"/>
+                    <rdf:Description rdf:about="http://www.semanticweb.org/pakoherrera/ontoboardgame#SomeNecessaryText"/>
+                    <rdf:Description rdf:about="http://www.semanticweb.org/pakoherrera/ontoboardgame#UnplayableInAnotherLanguage"/>
+                </owl:oneOf>
+            </owl:Class>
+        </owl:equivalentClass>
+        <rdfs:comment xml:lang="es">Grado en el que para poder disfrutar de la experiencia de juego se requiere comprender texto escrito en los componentes</rdfs:comment>
+        <rdfs:comment xml:lang="en">text and/or other language dependencies that appear on the components of a game</rdfs:comment>
+        <rdfs:label xml:lang="es">Dependencia idiomática</rdfs:label>
+        <rdfs:label xml:lang="en">Language Dependence</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/pakoherrera/ontoboardgame#LowWeightGame -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/pakoherrera/ontoboardgame#LowWeightGame">
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://www.semanticweb.org/pakoherrera/ontoboardgame#BoardGame"/>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://www.semanticweb.org/pakoherrera/ontoboardgame#weight"/>
+                        <owl:someValuesFrom>
+                            <rdfs:Datatype>
+                                <owl:onDatatype rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+                                <owl:withRestrictions rdf:parseType="Collection">
+                                    <rdf:Description>
+                                        <xsd:maxInclusive rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">2.0</xsd:maxInclusive>
+                                    </rdf:Description>
+                                </owl:withRestrictions>
+                            </rdfs:Datatype>
+                        </owl:someValuesFrom>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </owl:equivalentClass>
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/pakoherrera/ontoboardgame#BoardGame"/>
+        <rdfs:comment xml:lang="en">Board game with a BoardGameGeek weight of 2.0 or less</rdfs:comment>
+        <rdfs:comment xml:lang="es">Juego de mesa con un peso de BoardGameGeek de 2.0 o menos</rdfs:comment>
+        <rdfs:label xml:lang="es">Juego de peso bajo</rdfs:label>
+        <rdfs:label xml:lang="en">Low Weight Game</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/pakoherrera/ontoboardgame#Mechanic -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/pakoherrera/ontoboardgame#Mechanic">
+        <rdfs:comment xml:lang="en">Iteraction system of a significant part of a game. A game can have N mechanics</rdfs:comment>
+        <rdfs:comment xml:lang="es">Sistema de interacción que describe cómo se desarrolla una parte significativa de un juego. Un juego puede tener N mecánicas</rdfs:comment>
+        <rdfs:label xml:lang="en">Mechanic</rdfs:label>
+        <rdfs:label xml:lang="es">Mecánica</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/pakoherrera/ontoboardgame#Publisher -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/pakoherrera/ontoboardgame#Publisher">
+        <rdfs:subClassOf rdf:resource="http://schema.org/Organization"/>
+        <rdfs:comment xml:lang="es">Organización que publica o comercializa un juego</rdfs:comment>
+        <rdfs:comment xml:lang="en">Organization that publishes or sells a game</rdfs:comment>
+        <rdfs:label xml:lang="es">Editorial</rdfs:label>
+        <rdfs:label xml:lang="en">Publisher</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/pakoherrera/ontoboardgame#ShortDurationGame -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/pakoherrera/ontoboardgame#ShortDurationGame">
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://www.semanticweb.org/pakoherrera/ontoboardgame#BoardGame"/>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://www.semanticweb.org/pakoherrera/ontoboardgame#maxPlayTime"/>
+                        <owl:someValuesFrom>
+                            <rdfs:Datatype>
+                                <owl:onDatatype rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+                                <owl:withRestrictions rdf:parseType="Collection">
+                                    <rdf:Description>
+                                        <xsd:maxInclusive rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">45</xsd:maxInclusive>
+                                    </rdf:Description>
+                                </owl:withRestrictions>
+                            </rdfs:Datatype>
+                        </owl:someValuesFrom>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </owl:equivalentClass>
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/pakoherrera/ontoboardgame#BoardGame"/>
+        <rdfs:comment xml:lang="en">Board game with maximum playing time of 45 minutes</rdfs:comment>
+        <rdfs:comment xml:lang="es">Juego de mesa con duración máxima de 45 minutos</rdfs:comment>
+        <rdfs:label xml:lang="es">Juego de corta duración</rdfs:label>
+        <rdfs:label xml:lang="en">Short Duration Game</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Individuals
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.semanticweb.org/pakoherrera/ontoboardgame#ExtensiveUseOfText -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/pakoherrera/ontoboardgame#ExtensiveUseOfText">
+        <rdf:type rdf:resource="http://www.semanticweb.org/pakoherrera/ontoboardgame#LanguageDependence"/>
+        <rdfs:label xml:lang="es">Dependencia idiomática elevada en sus componentes</rdfs:label>
+        <rdfs:label xml:lang="en">High language dependency on their components</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/pakoherrera/ontoboardgame#ModerateInGameText -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/pakoherrera/ontoboardgame#ModerateInGameText">
+        <rdf:type rdf:resource="http://www.semanticweb.org/pakoherrera/ontoboardgame#LanguageDependence"/>
+        <rdfs:label xml:lang="es">Dependencia idiomática moderada en sus componentes</rdfs:label>
+        <rdfs:label xml:lang="en">Moderate language dependency on their components</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/pakoherrera/ontoboardgame#NoNecessaryInGameText -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/pakoherrera/ontoboardgame#NoNecessaryInGameText">
+        <rdf:type rdf:resource="http://www.semanticweb.org/pakoherrera/ontoboardgame#LanguageDependence"/>
+        <rdfs:label xml:lang="en">No necessary in Game Text</rdfs:label>
+        <rdfs:label xml:lang="es">Sin necesidad de uso de texto en los componentes</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/pakoherrera/ontoboardgame#SomeNecessaryText -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/pakoherrera/ontoboardgame#SomeNecessaryText">
+        <rdf:type rdf:resource="http://www.semanticweb.org/pakoherrera/ontoboardgame#LanguageDependence"/>
+        <rdfs:label xml:lang="es">Baja dependencia idiomática en sus componentes</rdfs:label>
+        <rdfs:label xml:lang="en">Low language dependence on their components</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/pakoherrera/ontoboardgame#UnplayableInAnotherLanguage -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/pakoherrera/ontoboardgame#UnplayableInAnotherLanguage">
+        <rdf:type rdf:resource="http://www.semanticweb.org/pakoherrera/ontoboardgame#LanguageDependence"/>
+        <rdfs:label xml:lang="es">Injugable en otro idioma</rdfs:label>
+        <rdfs:label xml:lang="en">Unplayable in another language</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // General axioms
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    <rdf:Description>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
+        <owl:members rdf:parseType="Collection">
+            <rdf:Description rdf:about="http://www.semanticweb.org/pakoherrera/ontoboardgame#BoardGame"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/pakoherrera/ontoboardgame#Category"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/pakoherrera/ontoboardgame#Designer"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/pakoherrera/ontoboardgame#LanguageDependence"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/pakoherrera/ontoboardgame#Mechanic"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/pakoherrera/ontoboardgame#Publisher"/>
+        </owl:members>
+    </rdf:Description>
+    <rdf:Description>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDifferent"/>
+        <owl:distinctMembers rdf:parseType="Collection">
+            <rdf:Description rdf:about="http://www.semanticweb.org/pakoherrera/ontoboardgame#ExtensiveUseOfText"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/pakoherrera/ontoboardgame#ModerateInGameText"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/pakoherrera/ontoboardgame#NoNecessaryInGameText"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/pakoherrera/ontoboardgame#SomeNecessaryText"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/pakoherrera/ontoboardgame#UnplayableInAnotherLanguage"/>
+        </owl:distinctMembers>
+    </rdf:Description>
+</rdf:RDF>
+
+
+
+<!-- Generated by the OWL API (version 4.5.29.2024-05-13T12:11:03Z) https://github.com/owlcs/owlapi -->
+

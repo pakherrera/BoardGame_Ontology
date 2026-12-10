@@ -1,0 +1,13 @@
+Función de cada carpeta:
+
+input: csv con gameBggIDs seleccionados manualmente.
+raw: respuestas XML sin modificar.
+scripts: programa de extracción y transformación.
+output: excel normalizado.
+config: token y tablas auxiliares, sin publicarlos.
+
+Ejemplos de uso de los Scripts:
+
+- Script-extracción: python .\scripts\extract_XML_from_BGG.py --input .\input\selected_games.csv --output .\raw\bgg_output.xml
+
+- Script-transformación:  python .\scripts\transform_XML_to_xlsx.py --input .\raw\bgg_output_261209_1939.xml --output .\output\bgg_etl_init1.xlsx

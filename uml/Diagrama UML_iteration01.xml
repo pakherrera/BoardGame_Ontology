@@ -1,0 +1,128 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mxfile host="app.diagrams.net">
+  <diagram name="Página-1" id="gB1mw-PTxhXkYQxUSZ3b">
+    <mxGraphModel dx="3292" dy="899" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="OMIciSuOnaFOQK_RI3T_-31" edge="1" parent="1" source="OMIciSuOnaFOQK_RI3T_-40" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.25;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;startArrow=classic;startFill=1;sketch=0;" target="OMIciSuOnaFOQK_RI3T_-42" value="hasMechanic">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="OMIciSuOnaFOQK_RI3T_-32" edge="1" parent="1" source="OMIciSuOnaFOQK_RI3T_-40" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.75;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;startArrow=classic;startFill=1;" target="OMIciSuOnaFOQK_RI3T_-44" value="hasCategory">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="OMIciSuOnaFOQK_RI3T_-33" edge="1" parent="1" source="OMIciSuOnaFOQK_RI3T_-40" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.25;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;startArrow=classic;startFill=1;" target="OMIciSuOnaFOQK_RI3T_-46">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="OMIciSuOnaFOQK_RI3T_-34" connectable="0" parent="OMIciSuOnaFOQK_RI3T_-33" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;" value="designedBy" vertex="1">
+          <mxGeometry relative="1" x="0.3212" as="geometry">
+            <mxPoint x="36" y="5" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="OMIciSuOnaFOQK_RI3T_-35" edge="1" parent="1" source="OMIciSuOnaFOQK_RI3T_-40" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;startArrow=classic;startFill=1;" target="OMIciSuOnaFOQK_RI3T_-48">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="OMIciSuOnaFOQK_RI3T_-36" connectable="0" parent="OMIciSuOnaFOQK_RI3T_-35" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;" value="PublisherBy" vertex="1">
+          <mxGeometry relative="1" x="0.4222" y="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="OMIciSuOnaFOQK_RI3T_-37" edge="1" parent="1" source="OMIciSuOnaFOQK_RI3T_-40" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.75;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;startArrow=classic;startFill=1;" target="OMIciSuOnaFOQK_RI3T_-50">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="OMIciSuOnaFOQK_RI3T_-38" connectable="0" parent="OMIciSuOnaFOQK_RI3T_-37" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;" value="hasLanguageDependence" vertex="1">
+          <mxGeometry relative="1" x="0.6148" y="-1" as="geometry">
+            <mxPoint x="96" y="-14" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="OMIciSuOnaFOQK_RI3T_-39" edge="1" parent="1" source="OMIciSuOnaFOQK_RI3T_-40" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;defaultLabelBackgroundColor=page;startArrow=block;startFill=0;endArrow=none;endFill=0;fontSize=20;">
+          <mxGeometry relative="1" x="-0.2908" as="geometry">
+            <mxPoint x="303" y="480" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="OMIciSuOnaFOQK_RI3T_-40" parent="1" style="swimlane;whiteSpace=wrap;html=1;" value="BoardGame" vertex="1">
+          <mxGeometry height="350" width="185" x="210" y="50" as="geometry">
+            <mxRectangle height="30" width="110" x="210" y="100" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="OMIciSuOnaFOQK_RI3T_-41" parent="OMIciSuOnaFOQK_RI3T_-40" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;" value="- bggGameId: string&lt;div&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;- title: string&lt;/span&gt;&lt;/div&gt;&lt;div&gt;- publicationYear: integer&lt;/div&gt;&lt;div&gt;- minPlayers: integer&lt;/div&gt;&lt;div&gt;- maxPlayers: integer&lt;/div&gt;&lt;div&gt;- minPlayTime: integer&lt;/div&gt;&lt;div&gt;- maxPlayTime: integer&lt;/div&gt;&lt;div&gt;- weight: decimal&lt;/div&gt;&lt;div&gt;- minimunAge: integer&lt;/div&gt;&lt;div&gt;- averageRating: decimal&lt;/div&gt;" vertex="1">
+          <mxGeometry height="160" width="155" x="15" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="OMIciSuOnaFOQK_RI3T_-42" parent="1" style="swimlane;whiteSpace=wrap;html=1;" value="Mechanic" vertex="1">
+          <mxGeometry height="120" width="200" x="600" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="OMIciSuOnaFOQK_RI3T_-43" parent="OMIciSuOnaFOQK_RI3T_-42" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;" value="- bggMechanicId: string" vertex="1">
+          <mxGeometry height="40" width="140" x="30" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="OMIciSuOnaFOQK_RI3T_-44" parent="1" style="swimlane;whiteSpace=wrap;html=1;" value="Category" vertex="1">
+          <mxGeometry height="100" width="200" x="600" y="270" as="geometry" />
+        </mxCell>
+        <mxCell id="OMIciSuOnaFOQK_RI3T_-45" parent="OMIciSuOnaFOQK_RI3T_-44" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;" value="- bggCategoryId: string" vertex="1">
+          <mxGeometry height="40" width="140" x="30" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="OMIciSuOnaFOQK_RI3T_-46" parent="1" style="swimlane;whiteSpace=wrap;html=1;" value="Designer" vertex="1">
+          <mxGeometry height="90" width="200" x="-350" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="OMIciSuOnaFOQK_RI3T_-47" parent="OMIciSuOnaFOQK_RI3T_-46" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;" value="- bggDesignerId: string" vertex="1">
+          <mxGeometry height="40" width="140" x="30" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="OMIciSuOnaFOQK_RI3T_-48" parent="1" style="swimlane;whiteSpace=wrap;html=1;" value="Publisher" vertex="1">
+          <mxGeometry height="90" width="200" x="-350" y="190" as="geometry" />
+        </mxCell>
+        <mxCell id="OMIciSuOnaFOQK_RI3T_-49" parent="OMIciSuOnaFOQK_RI3T_-48" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;" value="- bggPublisherId: string" vertex="1">
+          <mxGeometry height="40" width="140" x="30" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="OMIciSuOnaFOQK_RI3T_-50" parent="1" style="swimlane;whiteSpace=wrap;html=1;" value="&lt;div&gt;&amp;lt;&amp;lt;enumeration&amp;gt;&amp;gt;&lt;/div&gt;LanguageDependence" vertex="1">
+          <mxGeometry height="140" width="200" x="-350" y="300" as="geometry" />
+        </mxCell>
+        <mxCell id="ohilllFYwGN3CuD12SMx-2" parent="OMIciSuOnaFOQK_RI3T_-50" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;" value="NoNecessaryInGameText&lt;div&gt;SomeNecessaryText&lt;/div&gt;&lt;div&gt;ModerateInGameText&lt;/div&gt;&lt;div&gt;ExtensiveUseOfText&lt;/div&gt;&lt;div&gt;UnplayableInAnotherLanguage&lt;/div&gt;" vertex="1">
+          <mxGeometry height="90" width="163.5" x="18.25" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="OMIciSuOnaFOQK_RI3T_-52" edge="1" parent="1" source="OMIciSuOnaFOQK_RI3T_-53" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;defaultLabelBackgroundColor=page;endArrow=none;endFill=0;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="-160" y="480" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="OMIciSuOnaFOQK_RI3T_-53" parent="1" style="swimlane;whiteSpace=wrap;html=1;" value="ShortDurationGame" vertex="1">
+          <mxGeometry height="70" width="200" x="-260" y="530" as="geometry" />
+        </mxCell>
+        <mxCell id="OMIciSuOnaFOQK_RI3T_-54" edge="1" parent="1" source="OMIciSuOnaFOQK_RI3T_-55" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;defaultLabelBackgroundColor=page;endArrow=none;endFill=0;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="90" y="480" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="OMIciSuOnaFOQK_RI3T_-55" parent="1" style="swimlane;whiteSpace=wrap;html=1;" value="LowWeightGame" vertex="1">
+          <mxGeometry height="70" width="200" x="-10" y="530" as="geometry" />
+        </mxCell>
+        <mxCell id="OMIciSuOnaFOQK_RI3T_-56" edge="1" parent="1" source="OMIciSuOnaFOQK_RI3T_-57" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;defaultLabelBackgroundColor=page;endArrow=none;endFill=0;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="370" y="480" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="OMIciSuOnaFOQK_RI3T_-57" parent="1" style="swimlane;whiteSpace=wrap;html=1;" value="FillerGame" vertex="1">
+          <mxGeometry height="70" width="200" x="270" y="530" as="geometry" />
+        </mxCell>
+        <mxCell id="OMIciSuOnaFOQK_RI3T_-58" edge="1" parent="1" source="OMIciSuOnaFOQK_RI3T_-59" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;defaultLabelBackgroundColor=page;endArrow=none;endFill=0;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="660" y="480" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="OMIciSuOnaFOQK_RI3T_-59" parent="1" style="swimlane;whiteSpace=wrap;html=1;" value="InitiationGame" vertex="1">
+          <mxGeometry height="70" width="200" x="560" y="530" as="geometry" />
+        </mxCell>
+        <mxCell id="OMIciSuOnaFOQK_RI3T_-60" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;defaultLabelBackgroundColor=page;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="-160" y="480" as="sourcePoint" />
+            <mxPoint x="660" y="480" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ohilllFYwGN3CuD12SMx-9" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="1" vertex="1">
+          <mxGeometry height="30" width="40" x="-150" y="340" as="geometry" />
+        </mxCell>
+        <mxCell id="ohilllFYwGN3CuD12SMx-10" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="0..*" vertex="1">
+          <mxGeometry height="30" width="30" x="170" y="280" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
